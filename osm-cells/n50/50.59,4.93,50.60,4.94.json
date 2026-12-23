@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.59,"west":4.93,"north":50.6,"east":4.94},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/387294288",50.59127,4.93123,"Au Bois Alexandre","landuse/forest"],["node/11277488905",50.5989,4.93121,"","amenity/vending_machine"]]}

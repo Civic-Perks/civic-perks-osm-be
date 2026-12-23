@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.59,"west":4.73,"north":50.6,"east":4.74},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9796290839",50.59444,4.73119,"","amenity/bicycle_parking"],["way/1317701223",50.59972,4.7326,"","historic/roman_road"]]}

@@ -4,8 +4,9 @@ The named places and the cities of **Belgium** (BE), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 190,531 places in 16 part(s) of this repository
-- 15,584 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 728,677 places in 55 part(s) of this repository
+- 15,538 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 86,808 transport stops and 7,224 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **15 cities**, **359 towns** and 15,210 smaller settlements, 15,584 rows in all:
+The cities and towns this repository names — **15 cities**, **359 towns** and 15,164 smaller settlements, 15,538 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -343,7 +344,7 @@ The cities and towns this repository names — **15 cities**, **359 towns** and 
 | Ternat | town | 50.8713 | 4.1757 |
 | Tervuren | town | 50.8242 | 4.5139 |
 | Tessenderlo | town | 51.0676 | 5.0879 |
-| Theux | town | 50.5349 | 5.8133 |
+| Theux | town | 50.5359 | 5.8237 |
 | Thuin | town | 50.3397 | 4.2870 |
 | Tielt | town | 51.0003 | 3.3273 |
 | Tienen | town | 50.8075 | 4.9372 |

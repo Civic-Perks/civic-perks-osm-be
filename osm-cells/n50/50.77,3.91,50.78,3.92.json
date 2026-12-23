@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.77,"west":3.91,"north":50.78,"east":3.92},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/578611865",50.77128,3.91787,"","amenity/animal_shelter"],["node/3767107417",50.77698,3.91573,"","emergency/fire_hydrant"]]}

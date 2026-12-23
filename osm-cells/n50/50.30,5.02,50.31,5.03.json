@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.3,"west":5.02,"north":50.31,"east":5.03},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2340296452",50.30025,5.02841,"","public_transport/stop_position"],["node/2340296455",50.30028,5.02843,"Sovet Basse","highway/bus_stop"]]}
